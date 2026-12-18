@@ -1,11 +1,10 @@
 # Mardo
 
-Mardo is a native macOS Markdown viewer and editor from Floof Logic. It renders
-ordinary `.md` files with Core Text and no web view, previews them in Finder
-Quick Look, follows saves made by coding agents while keeping your unsaved
-edits, and steps back through the states a file was in. This is its public
-package, support, security, and issue-tracking repository. Mardo's
-product source is private and is not published here.
+Mardo is a free native macOS Markdown viewer, Finder Quick Look extension, and optional editor from [Floof Logic](https://flooflogic.com/). It renders ordinary local `.md` files (15 Markdown extensions across 9 macOS UTIs) with Core Text and Core Graphics — zero WebView and zero JavaScript in the reader or Quick Look — previews them in Finder with real `⌘C` copy-paste and live reload, follows saves made by coding agents while keeping your unsaved edits, scrubs recent states with Timewarp (`⌘Y`), exposes a local stdio MCP server (`mardo mcp`), and supports isolated JavaScript plugins with zero core overhead. Optional **Mardo Pro** ($29.99 once, offline license, no subscription) adds Rendered/Source editing and deterministic PDF, HTML, academic LaTeX (`.tex`), and semantic NDJSON export.
+
+[mardo.app](https://mardo.app/) · [Free Finder Quick Look](https://mardo.app/quicklook/) · [Claude Code & Timewarp](https://mardo.app/claude-code/) · [Plugins](https://mardo.app/plugins/) · [Benchmarks](https://mardo.app/benchmarks/) · [Quick Look Comparison](https://mardo.app/compare/mac-markdown-quick-look/) · [Pricing](https://mardo.app/pricing/)
+
+This is Mardo's public package, support, security, release, and issue-tracking repository. Mardo's product source is private and is not published here.
 
 ## Engineering and benchmarks
 
@@ -17,9 +16,9 @@ and the date, and every change is a visible diff in that file's history.
 
 ## Download
 
-Download the current signed and notarized Mardo release from
-[mardo.app](https://downloads.flooflogic.com/mardo/latest/Mardo.zip). Mardo
-requires macOS 14 Sonoma or later.
+Download the current signed and notarized Universal macOS installer
+([Mardo.dmg](https://github.com/FloofLogic/mardo/releases/latest/download/Mardo.dmg))
+or visit [mardo.app](https://mardo.app/). Mardo requires macOS 14 Sonoma or later.
 
 ## Homebrew
 
