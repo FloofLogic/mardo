@@ -1,0 +1,22 @@
+{
+  "name": "mardo",
+  "version": "1.0.0",
+  "description": "Connect Claude Code to Mardo on macOS: local stdio MCP tools, a focus-friendly Markdown auto-open hook, and the /mardo-review skill.",
+  "icon": ".claude-plugin/icon.png",
+  "author": {
+    "name": "Floof Logic",
+    "email": "support@mardo.app",
+    "url": "https://flooflogic.com/"
+  },
+  "homepage": "https://mardo.app/claude-code/",
+  "repository": "https://github.com/FloofLogic/mardo",
+  "license": "MIT",
+  "keywords": [
+    "mardo",
+    "markdown",
+    "macos",
+    "quicklook",
+    "mcp",
+    "claude-code"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "mardo",
+  "version": "1.0.0",
+  "description": "Connect OpenAI Codex to Mardo on macOS with local stdio MCP tools and the mardo-review Markdown workflow skill.",
+  "author": {
+    "name": "Floof Logic",
+    "email": "support@mardo.app",
+    "url": "https://flooflogic.com/"
+  },
+  "homepage": "https://mardo.app/claude-code/",
+  "repository": "https://github.com/FloofLogic/mardo",
+  "license": "MIT",
+  "keywords": [
+    "mardo",
+    "markdown",
+    "macos",
+    "quicklook",
+    "mcp",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Mardo",
+    "shortDescription": "Open and review local Markdown files live in Mardo on macOS.",
+    "longDescription": "Connect OpenAI Codex to Mardo, the native macOS Markdown viewer and Finder Quick Look extension built on MarkEngineV3. Exposes local stdio MCP tools (open_in_mardo, read_selection, plugin manual tools) and the mardo-review skill.",
+    "developerName": "Floof Logic",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "websiteURL": "https://mardo.app/",
+    "privacyPolicyURL": "https://mardo.app/privacy/",
+    "termsOfServiceURL": "https://mardo.app/terms/",
+    "defaultPrompt": [
+      "Open PLAN.md in Mardo for live review",
+      "Read the passage I highlighted in Mardo"
+    ],
+    "brandColor": "#42CDBD"
+  }
+}

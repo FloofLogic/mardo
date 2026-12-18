@@ -1,0 +1,16 @@
+{
+  "mardo-auto-open": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./scripts/open-in-mardo-agy.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

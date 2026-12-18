@@ -53,6 +53,36 @@ Developer ID identity and notarization, and then runs the same signed native
 installed in `/Applications`. See [NPM_CONTRACT.md](NPM_CONTRACT.md) for cache,
 network, update, removal, and failure behavior.
 
+## AI Coding Agents (Claude Code, OpenAI Codex, Antigravity)
+
+This repository also ships MIT-licensed official agent plugins bundling Mardo's
+local stdio MCP server (`mardo mcp`), the `mardo-review` workflow skill, and a
+focus-friendly auto-open hook for Markdown files (zero network port, zero cloud
+account):
+
+**Claude Code:**
+
+```sh
+/plugin install mardo --marketplace FloofLogic/mardo
+```
+
+**OpenAI Codex CLI:**
+
+```sh
+codex plugin marketplace add FloofLogic/mardo
+codex plugin add mardo@flooflogic
+```
+
+**Google Antigravity (`agy`):**
+
+```sh
+agy plugin install https://github.com/FloofLogic/mardo/tree/main/plugins/mardo-antigravity
+```
+
+You can also wire `mardo mcp` with one click from **Mardo → Settings… → AI**.
+See [mardo.app/claude-code/](https://mardo.app/claude-code/) and
+[mardo.app/mcp/](https://mardo.app/mcp/) for details.
+
 ## Support
 
 - [Report a reproducible public bug](https://github.com/FloofLogic/mardo/issues/new/choose).

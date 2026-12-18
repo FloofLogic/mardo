@@ -1,0 +1,12 @@
+{
+  "name": "mardo",
+  "version": "1.0.0",
+  "description": "Connect Google Antigravity (agy) to Mardo on macOS: local stdio MCP tools, a focus-friendly Markdown auto-open hook, and the mardo-review skill.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Floof Logic",
+    "url": "https://flooflogic.com/"
+  },
+  "homepage": "https://mardo.app/claude-code/",
+  "repository": "https://github.com/FloofLogic/mardo"
+}

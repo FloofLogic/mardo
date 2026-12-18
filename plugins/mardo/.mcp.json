@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mardo": {
+      "command": "mardo",
+      "args": ["mcp"]
+    }
+  }
+}

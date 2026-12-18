@@ -1,0 +1,16 @@
+{
+  "description": "Automatically opens newly written Markdown files in Mardo once per session so Follow Live Edits and Timewarp take over without stealing focus on later edits.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}/scripts/open-in-mardo.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}

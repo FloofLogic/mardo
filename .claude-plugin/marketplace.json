@@ -1,0 +1,36 @@
+{
+  "name": "flooflogic",
+  "owner": {
+    "name": "Floof Logic",
+    "email": "support@mardo.app"
+  },
+  "metadata": {
+    "description": "Official Claude Code plugin for Mardo, the native macOS Markdown viewer and Finder Quick Look extension by Floof Logic.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mardo",
+      "source": "./plugins/mardo",
+      "description": "Open Markdown plans and specs live in Mardo on macOS with local stdio MCP, a focus-friendly auto-open hook, and the /mardo-review workflow.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Floof Logic",
+        "email": "support@mardo.app"
+      },
+      "homepage": "https://mardo.app/claude-code/",
+      "repository": "https://github.com/FloofLogic/mardo",
+      "license": "MIT",
+      "keywords": [
+        "mardo",
+        "markdown",
+        "macos",
+        "quicklook",
+        "mcp",
+        "claude-code",
+        "viewer",
+        "preview"
+      ]
+    }
+  ]
+}
